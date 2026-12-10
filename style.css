@@ -1,0 +1,51 @@
+body {
+    min-height: 100vh;
+}
+
+.content-background {
+    padding: 1rem 0;
+    background: url("fillerbgob.png") center / cover no-repeat;
+}
+
+.courses-background {
+    padding: 1rem 0 2rem;
+    background: url("backgroundimagecourses2.png") center / cover no-repeat;
+}
+
+.enroll-background {
+    min-height: calc(100vh - 56px);
+    background: url("enrollbg.png") center / cover no-repeat;
+}
+
+.contact-background {
+    min-height: calc(100vh - 56px);
+    padding: 1rem 0 2rem;
+    background: url("contactbg.png") center / cover no-repeat;
+}
+
+.aboutus-background {
+    min-height: calc(100vh - 56px);
+}
+
+.aboutus-member-photo {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.enroll-form-card {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.navbar-logo {
+    height: 40px;
+    width: auto;
+}
+
+.course-card-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
